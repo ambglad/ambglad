@@ -8,7 +8,7 @@ I'm a recent graduate with a **Master's degree in Digital Management (Double Deg
 
 My journey combines digital transformation, data, programming, and cloud technologies. I'm currently developing my skills in **Cloud Engineering**, with a particular focus on AWS, Infrastructure as Code, automation, and scalable cloud infrastructure.
 
-I enjoy understanding how things work and, most importantly, **building things from scratch — from the initial idea to a functional solution.**
+I enjoy understanding how things work and, most importantly, **building things from scratch, from the initial idea to a functional solution.**
 
 ---
 
